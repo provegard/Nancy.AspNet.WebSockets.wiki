@@ -1,4 +1,4 @@
-Note that installation is covered in the README.md file in the repository root.
+Note that package installation via NuGet is covered in the README.md file in the repository root.
 
 ## Basic installation
 
