@@ -1,4 +1,4 @@
-## Thank you for installing Nancy.AspNet.WebSockets!
+## Thank you for installing Nancy.AspNet.WebSockets, but...
 
 You see this page because you just installed Nancy.AspNet.WebSockets in a Visual Studio project, but the installer detected that **the custom HTTP handler required for proper functionality was not added to `Web.config`**. This can happen for a number of reasons:
 
