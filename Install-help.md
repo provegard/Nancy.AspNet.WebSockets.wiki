@@ -1,4 +1,4 @@
-## Thank you for installing Nancy.AspNet.WebSockets!
+## Thank you for installing Nancy.AspNet.WebSockets, but...
 
 You see this page because you just installed Nancy.AspNet.WebSockets in a Visual Studio project, but the installer couldn't verify that `Web.config` was updated properly. This can happen if you accidentally installed in a non-web project.
 
